@@ -1,133 +1,54 @@
-# 👋 Hi, I'm Waleed Waheed
+# Waleed Waheed
 
-🚀 **Senior Full-Stack Engineer | Web3 & Blockchain Architect | AI Engineer**
+**Senior Full-Stack Engineer · AI Systems · Blockchain**
 
-I build **scalable, production-grade software systems** across **Blockchain, Web3, AI, and Cloud-native architectures**.  
-My work focuses on **clean architecture, smart contracts, decentralized apps, automation, and open-source engineering**. 
+Islamabad, Pakistan · [LinkedIn](https://linkedin.com/in/waleed-waheed)
 
----
+I design and ship production software across full-stack platforms, LLM applications, and Web3 systems. My work sits at the intersection of product engineering, automation, and scalable architecture — from APIs and cloud delivery to agents, RAG, and smart contracts.
 
-## 🧠 Professional Summary
+## Focus
 
-- 🔗 **Web3 & Blockchain Development** (Smart Contracts, DeFi, NFTs, Tokenomics)
-- 🤖 **AI & Automation Systems** (LLMs, agents, data pipelines)
-- ⚙️ **Full-Stack Engineering** (Frontend, Backend, Cloud, DevOps)
-- 🧪 Strong **open-source contributor** with long-term repo maintenance
-- 🏗️ Experience building **real-world, production systems**
+- Full-stack product engineering for web and mobile backends
+- LLM applications: agents, retrieval-augmented generation, and workflow automation
+- Blockchain systems: smart contracts, dApps, and on-chain integrations
+- Reliable delivery with clean architecture, testing, and CI/CD
 
-I actively explore and build at the intersection of **AI × Blockchain × Scalable Systems**.
+## Selected repositories
 
----
+| Project | Description |
+| --- | --- |
+| [FastAPI Microservice with AI + RBAC](https://github.com/waleedahmedwaheed/FastAPI-Microservice-with-AI-Integration-RBAC) | FastAPI service with AI integration and role-based access control |
+| [RAG Knowledge Hub](https://github.com/waleedahmedwaheed/rag-knowledge-hub) | Retrieval-augmented generation starter for document Q&A |
+| [AI Agent Orchestrator](https://github.com/waleedahmedwaheed/ai-agent-orchestrator) | Multi-agent orchestration for planned, tool-using workflows |
+| [LLM Observability Kit](https://github.com/waleedahmedwaheed/llm-observability-kit) | Tracing, evals, and quality checks for LLM applications |
+| [AI Smart Contract Auditor](https://github.com/waleedahmedwaheed/ai-smart-contract-auditor) | AI-assisted review workflow for Solidity contracts |
+| [Multi-tenant SaaS Starter](https://github.com/waleedahmedwaheed/multi-tenant-saas-starter) | Starter architecture for multi-tenant SaaS products |
+| [Python Web3 Starter](https://github.com/waleedahmedwaheed/python-web3-starter) | Python foundation for Web3 and chain integrations |
+| [Pharmacy](https://github.com/waleedahmedwaheed/Pharmacy) | Production-oriented pharmacy application work |
 
-## 🌐 Connect With Me
+## Technical stack
 
-- LinkedIn → https://linkedin.com/in/waleed-waheed  
+**Languages**  
+TypeScript · JavaScript · Python · PHP · Solidity · SQL
 
----
+**Application engineering**  
+React · Next.js · Vue · Node.js · NestJS · Express · Laravel · REST · GraphQL
 
-## 💻 Complete Tech Stack
+**AI and data**  
+OpenAI APIs · LLM integrations · agents · embeddings · vector search · data pipelines
 
-### 🔹 Programming Languages
-PHP · JavaScript · TypeScript · Python · Solidity · Rust (basic) · Bash
+**Blockchain**  
+Ethereum / EVM · Solana · smart contracts · wallets · indexing
 
-### 🔹 Frontend Engineering
-React · Next.js · Vue.js · Nuxt  
-Redux · Zustand · React Query  
-Tailwind CSS · Bootstrap · SASS · Styled Components  
-GSAP · Chart.js · D3.js  
+**Platform**  
+PostgreSQL · MySQL · MongoDB · Redis · AWS · Docker · GitHub Actions · Cloudflare
 
-### 🔹 Backend Engineering
-Node.js · Express.js · NestJS  
-Laravel · REST APIs · GraphQL  
-JWT · OAuth · WebSockets  
+## GitHub activity
 
-### 🔹 Blockchain & Web3
-Ethereum · EVM Chains · BNB Chain  
-Solana · Algorand  
-Smart Contracts · DeFi · NFTs · Token Standards  
-WalletConnect · MetaMask · Phantom  
-On-chain indexing · Analytics · Subgraphs  
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=waleedahmedwaheed&show_icons=true&hide_border=true&include_all_commits=true&count_private=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waleedahmedwaheed&layout=compact&hide_border=true)
 
-### 🔹 AI & Data
-OpenAI APIs · LLM Integrations  
-AI Agents · Prompt Engineering  
-Python Automation · Data Pipelines  
-Vector Databases · Embeddings  
+## Contact
 
-### 🔹 Databases & Storage
-MySQL · PostgreSQL · MongoDB  
-DynamoDB · SQLite  
-Redis · IPFS · Cloud Storage  
-
-### 🔹 Cloud & DevOps
-AWS (EC2, S3, Lambda, RDS)  
-Cloudflare · Firebase  
-Vercel · Netlify · Heroku  
-CI/CD · GitHub Actions · Docker  
-
-### 🔹 Testing & Quality
-Unit Testing · Integration Testing  
-Postman · Jest · Cypress  
-Code Reviews · Refactoring  
-
-### 🔹 Tools & Productivity
-Git · GitHub · GitHub Projects  
-Postman · Figma  
-Adobe Photoshop · Illustrator · After Effects  
-
----
-
-## 📊 GitHub Activity & Statistics
-
-### 🔥 Overall GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=waleedahmedwaheed&theme=dark&include_all_commits=true&count_private=true)
-
-### ⚡ Contribution Streak
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=waleedahmedwaheed&theme=dark)
-
-### 🧠 Most Used Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waleedahmedwaheed&layout=compact&theme=dark)
-
----
-
-## 🏆 GitHub Achievements & Open-Source Impact
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=waleedahmedwaheed&theme=radical&margin-w=4)
-
-**What this reflects:**
-- ✔️ Consistent long-term contributor
-- ✔️ Multi-language development
-- ✔️ Open-source collaboration
-- ✔️ Active maintenance of repositories
-
----
-
-## 🚀 Top Contributed Repositories
-
-![Top Contributed Repos](https://github-contributor-stats.vercel.app/api?username=waleedahmedwaheed&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-## ✍️ Random Developer Quote
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-## 👀 Profile Views
-
-![Profile Views](https://visitcount.itsvg.in/api?id=waleedahmedwaheed&color=0)
-
----
-
-## 💰 Support My Open-Source Work
-
-If my repositories or contributions help you, consider supporting ☕
-
-👉 https://buymeacoffee.com/waleedahmed  
-
----
-
-## 🔎 SEO Keywords (for GitHub Search)
-
-**Web3 Developer, Blockchain Engineer, Smart Contract Developer, AI Engineer, Full Stack Developer, Open Source Contributor, DeFi Developer, NFT Engineer, dApp Developer, Ethereum, Solana, Algorand, React, Node.js, Laravel, AWS, GitHub Developer**
+- LinkedIn: [linkedin.com/in/waleed-waheed](https://linkedin.com/in/waleed-waheed)
+- GitHub: [github.com/waleedahmedwaheed](https://github.com/waleedahmedwaheed)
