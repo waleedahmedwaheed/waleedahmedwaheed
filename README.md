@@ -41,7 +41,7 @@ PostgreSQL · MongoDB · Redis · AWS · Docker · GitHub Actions · Cloudflare
 
 ## 📊 GitHub activity
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=waleedahmedwaheed&show_icons=true&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=waleedahmedwaheed&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&v=20261225b)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waleedahmedwaheed&layout=compact&hide_border=true&langs_count=6&hide=php,blade,hack,css,html,javascript,sass,less,scss,vue,objective-c,java,c%23,c%2B%2B,qml,ruby,batchfile,powershell,c,kotlin,shell,swift,dockerfile)
 
 ## 📬 Contact
