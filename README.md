@@ -1,52 +1,48 @@
 # 👋 Hi, I'm Waleed Waheed
 
-🚀 **Senior Full stack & AI Engineer | LLMs, RAG, AI Agents, GenAI Systems | OpenAI · Claude · Llama · LangChain · Cloud**
+🤖 **AI Engineer | LLMs, RAG, AI Agents, GenAI Systems | OpenAI · Claude · Llama · LangChain · Python · Cloud**
 
 📍 Islamabad, Pakistan · 🔗 [LinkedIn](https://linkedin.com/in/waleed-waheed)
 
-I design and ship production software across full-stack platforms, LLM applications, and Web3 systems. My work sits at the intersection of product engineering, automation, and scalable architecture — from APIs and cloud delivery to agents, RAG, and smart contracts.
+I build production AI systems: LLM applications, retrieval-augmented generation, autonomous agents, and the full-stack platforms that put those models into real products.
 
 ## 🧠 Focus
 
-- 💻 Full-stack product engineering for web and mobile backends
-- 🤖 LLM applications: agents, retrieval-augmented generation, and workflow automation
-- ⛓️ Blockchain systems: smart contracts, dApps, and on-chain integrations
-- 🛠️ Reliable delivery with clean architecture, testing, and CI/CD
+- 🤖 LLM apps, RAG pipelines, and AI agents
+- 🧬 Embeddings, vector search, and grounded generation
+- 🛠️ Tool calling, MCP, evals, and observability
+- 💻 Full-stack delivery for AI products on cloud infrastructure
 
 ## 📂 Selected repositories
 
 | Project | Description |
 | --- | --- |
-| [⚡ FastAPI Microservice with AI + RBAC](https://github.com/waleedahmedwaheed/FastAPI-Microservice-with-AI-Integration-RBAC) | FastAPI service with AI integration and role-based access control |
-| [📚 RAG Knowledge Hub](https://github.com/waleedahmedwaheed/rag-knowledge-hub) | Retrieval-augmented generation starter for document Q&A |
+| [📚 RAG Knowledge Hub](https://github.com/waleedahmedwaheed/rag-knowledge-hub) | Retrieval-augmented generation for document ingestion and grounded Q&A |
 | [🧩 AI Agent Orchestrator](https://github.com/waleedahmedwaheed/ai-agent-orchestrator) | Multi-agent orchestration for planned, tool-using workflows |
-| [📈 LLM Observability Kit](https://github.com/waleedahmedwaheed/llm-observability-kit) | Tracing, evals, and quality checks for LLM applications |
-| [🔍 AI Smart Contract Auditor](https://github.com/waleedahmedwaheed/ai-smart-contract-auditor) | AI-assisted review workflow for Solidity contracts |
-| [🏢 Multi-tenant SaaS Starter](https://github.com/waleedahmedwaheed/multi-tenant-saas-starter) | Starter architecture for multi-tenant SaaS products |
-| [🌐 Python Web3 Starter](https://github.com/waleedahmedwaheed/python-web3-starter) | Python foundation for Web3 and chain integrations |
-| [💊 Pharmacy](https://github.com/waleedahmedwaheed/Pharmacy) | Production-oriented pharmacy application work |
+| [🎙️ Voice AI Agent](https://github.com/waleedahmedwaheed/voice-ai-agent) | Realtime speech-to-speech assistant loop |
+| [📈 LLM Observability Kit](https://github.com/waleedahmedwaheed/llm-observability-kit) | Tracing, evals, latency, and quality checks for LLM apps |
+| [⚡ FastAPI Microservice with AI + RBAC](https://github.com/waleedahmedwaheed/FastAPI-Microservice-with-AI-Integration-RBAC) | FastAPI AI service with role-based access control |
+| [🔌 MCP Tool Server](https://github.com/waleedahmedwaheed/mcp-tool-server) | Model Context Protocol tools, resources, and prompts |
+| [🛡️ AI Guardrails Kit](https://github.com/waleedahmedwaheed/ai-guardrails-kit) | Input checks, PII redaction, and output validation |
+| [🧠 Agent Memory Store](https://github.com/waleedahmedwaheed/agent-memory-store) | Short-term and long-term memory for AI agents |
+| [🔍 AI Smart Contract Auditor](https://github.com/waleedahmedwaheed/ai-smart-contract-auditor) | AI-assisted review workflow for smart contracts |
+| [📝 AI Content Pipeline](https://github.com/waleedahmedwaheed/ai-content-pipeline) | Research, drafting, and multi-format AI content automation |
 
 ## 💻 Technical stack
 
-**Languages**  
-TypeScript · JavaScript · Python · PHP · Solidity · SQL
+**AI / ML**  
+Python · OpenAI · Claude · Llama · LangChain · RAG · agents · embeddings · vector databases · prompt engineering
 
 **Application engineering**  
-React · Next.js · Vue · Node.js · NestJS · Express · Laravel · REST · GraphQL
+FastAPI · TypeScript · Node.js · React · Next.js · REST · GraphQL
 
-**AI and data**  
-OpenAI · Claude · Llama · LangChain · LLM integrations · agents · embeddings · vector search · data pipelines
-
-**Blockchain**  
-Ethereum / EVM · Solana · smart contracts · wallets · indexing
-
-**Platform**  
-PostgreSQL · MySQL · MongoDB · Redis · AWS · Docker · GitHub Actions · Cloudflare
+**Data and platform**  
+PostgreSQL · MongoDB · Redis · AWS · Docker · GitHub Actions · Cloudflare
 
 ## 📊 GitHub activity
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=waleedahmedwaheed&show_icons=true&hide_border=true&include_all_commits=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waleedahmedwaheed&layout=compact&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waleedahmedwaheed&layout=compact&hide_border=true&langs_count=6&hide=php,blade,hack,css,html,javascript,sass,less,scss,vue,objective-c,java,c%23,c%2B%2B,qml,ruby,batchfile,powershell,c,kotlin,shell,swift,dockerfile)
 
 ## 📬 Contact
 
